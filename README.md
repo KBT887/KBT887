@@ -13,9 +13,9 @@
 
 I use React, Next.js, Tailwind CSS and Vite for the front end, and Node.js, Express, MongoDB and PostgreSQL for the back end. I host on Vercel, take payments with Shopify and Stripe, and send email with Resend. I build offline apps with IndexedDB and Dexie, package them for iOS and Android with Capacitor and for desktop with Electron, and test with Vitest and Playwright.
 
-From January 1 through December 16, 2026, GitHub counted **2,971 contributions**, including 2,367 private contributions. My public activity included 490 commits, 111 pull requests, 0 issues and 3 new repositories. I contributed on 41 days, with a 36-day streak ending December 16.
+From January 1 through December 17, 2026, GitHub counted **3,037 contributions**, including 2,372 private contributions. My public activity included 533 commits, 129 pull requests, 0 issues and 3 new repositories. I contributed on 41 days, with a 36-day streak ending December 16.
 
-Language share by code bytes in my public, non-fork repositories was TypeScript 77.56%, JavaScript 10.30%, CSS 6.72%, HTML 3.60%, Swift 1.03%, Java 0.50%, Kotlin 0.22% and Python 0.08%. Each square represents about 0.25% of the total.
+Language share by code bytes in my public, non-fork repositories was TypeScript 77.53%, JavaScript 10.29%, CSS 6.74%, HTML 3.63%, Swift 1.03%, Java 0.50%, Kotlin 0.22% and Python 0.08%. Each square represents about 0.25% of the total.
 
 </details>
 
@@ -37,4 +37,4 @@ I also built [C' Lifts](https://github.com/KBT887/clifts), an offline workout co
 
 For a website, an online store or monthly site care, **[start at kbtech.ca](https://kbtech.ca)**.
 
-<!-- Owner: Kelvin Bonner. Last reviewed: 2026-12-16. Review when: a new site launches, a site above goes offline, the agency name or services change, the Ghost Entertainment repository stops being public, or I finish at the University of Windsor. -->
+<!-- Owner: Kelvin Bonner. Last reviewed: 2026-12-17. Review when: a new site launches, a site above goes offline, the agency name or services change, the Ghost Entertainment repository stops being public, or I finish at the University of Windsor. -->
