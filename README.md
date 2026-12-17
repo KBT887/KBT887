@@ -31,7 +31,7 @@ I build phone-first websites and online stores for small businesses in Windsor, 
 
 As of December 2026 all five are live and I am still shipping updates to them. The Ghost Entertainment code is public. The rest is in private repositories, so for those the sites themselves are the best way to see my work.
 
-I also built [C' Lifts](https://github.com/KBT887/clifts), an offline strength training log that works without an account.
+I also built [C' Lifts](https://github.com/KBT887/clifts), an offline workout coach. It needs no account, and your data stays on your device.
 
 ## Work with me
 
