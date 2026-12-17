@@ -1,0 +1,87 @@
+name: Update profile card
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      force_render:
+        description: "Re-render kelvin-still.png and run all checks even if stats did not change"
+        type: boolean
+        default: false
+      commit_changes:
+        description: "Commit and push changes when running manually on a non-main branch"
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [refresh-profile]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live GitHub stats and rebuild SVG and README
+        id: build
+        run: |
+          python generator/update.py --build-only
+          if git diff --quiet -- kelvin.svg README.md linkedin.svg x.svg generator/snapshot.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No profile stat changes detected."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Profile stats changed; proceeding to render and verify."
+          fi
+
+      - name: Cache Playwright Chromium
+        if: steps.build.outputs.changed == 'true' || inputs.force_render == true
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-v1
+
+      - name: Install render and verification dependencies
+        if: steps.build.outputs.changed == 'true' || inputs.force_render == true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-liberation
+          python -m pip install --quiet playwright pillow beautifulsoup4
+          python -m playwright install --with-deps chromium
+
+      - name: Render reduced-motion PNG and verify card
+        if: steps.build.outputs.changed == 'true' || inputs.force_render == true
+        run: |
+          python generator/render.py
+          python generator/check.py ci
+
+      - name: Commit and push updated profile
+        if: >
+          steps.build.outputs.changed == 'true' &&
+          (github.ref == 'refs/heads/main' || inputs.commit_changes == true)
+        run: |
+          git config user.name "Kelvin Bonner"
+          git config user.email "profile-sync@kbtech.ca"
+          git add kelvin.svg kelvin-still.png README.md linkedin.svg x.svg generator/snapshot.json
+          if git diff --cached --quiet; then
+            echo "Nothing staged to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh GitHub profile stats"
+          git push origin HEAD:${{ github.ref_name }}
