@@ -2047,7 +2047,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <g class="on" style="--at:1.68s">
 <rect x="44" y="530" width="12" height="12" rx="2" fill="#2ea043"/>
 <text x="77" y="542" class="">C' Lifts</text>
-<text x="315" y="542" class="muted">Offline training log</text>
+<text x="315" y="542" class="muted">Offline workout coach</text>
 <text x="653" y="542" class="muted">TypeScript + PWA</text>
 </g>
 
