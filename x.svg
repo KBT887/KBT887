@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="126" height="36" viewBox="0 0 126 36" role="img" aria-label="@kbkbkb233">
 <title>@kbkbkb233</title>
 <!-- Simple Icons, CC0 -->
-<rect width="126" height="36" rx="7" fill="#03210e"/>
-<path transform="translate(10 9) scale(0.75000)" fill="#97d081" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
-<text x="36" y="23" fill="#e9f5e8" font-family="Consolas, monospace" font-size="14">@kbkbkb233</text>
+<rect x=".5" y=".5" width="125" height="35" rx="6" fill="#151b23" stroke="#3d444d"/>
+<path transform="translate(10 9) scale(0.75000)" fill="#56d364" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+<text x="36" y="23" fill="#f0f6fc" font-family="Consolas, monospace" font-size="14">@kbkbkb233</text>
 </svg>
