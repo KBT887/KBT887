@@ -11,7 +11,7 @@
 <details>
 <summary>Stack and GitHub activity in text</summary>
 
-I use React, Next.js, Tailwind CSS and Vite for the front end, Node.js, Express and PostgreSQL for the back end, and Shopify and Stripe for commerce. I build offline apps with IndexedDB and Dexie, package them for iOS and Android with Capacitor, and test with Vitest and Playwright.
+I use React, Next.js, Tailwind CSS and Vite for the front end, and Node.js, Express, MongoDB and PostgreSQL for the back end. I host on Vercel, take payments with Shopify and Stripe, and send email with Resend. I build offline apps with IndexedDB and Dexie, package them for iOS and Android with Capacitor and for desktop with Electron, and test with Vitest and Playwright.
 
 From January 1 through December 16, 2026, GitHub counted **2,971 contributions**, including 2,367 private contributions. My public activity included 490 commits, 111 pull requests, 0 issues and 3 new repositories. I contributed on 41 days, with a 36-day streak ending December 16.
 
