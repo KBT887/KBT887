@@ -2154,12 +2154,12 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="917" y="941" class="muted" text-anchor="end">JAN 1 – DEC 17, 2026</text>
 <g class="on" style="--at:1.10s">
 <path transform="translate(52 971)" fill="none" stroke="#2ea043" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 12h6m10 0h6 M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/>
-<text x="92" y="995" class="num" text-anchor="start">533</text>
+<text x="92" y="995" class="num" text-anchor="start">538</text>
 <text x="52" y="1027" class="muted" text-anchor="start">Commits</text>
 </g>
 <g class="on" style="--at:1.20s">
 <path transform="translate(276 971)" fill="none" stroke="#2ea043" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8v8 M19 16v-7q0-4-4-4h-4m3-3-3 3 3 3 M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M8 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
-<text x="316" y="995" class="num" text-anchor="start">129</text>
+<text x="316" y="995" class="num" text-anchor="start">132</text>
 <text x="276" y="1027" class="muted" text-anchor="start">Pull requests</text>
 </g>
 <path stroke="#3d444d" d="M245 968v61"/>
@@ -2516,9 +2516,9 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="84" y="1276" width="8.2" height="8.2" rx="1.2" fill="#56d364"/>
 <rect x="94" y="1276" width="8.2" height="8.2" rx="1.2" fill="#56d364"/>
 <rect x="104" y="1276" width="8.2" height="8.2" rx="1.2" fill="#56d364"/>
-<rect x="114" y="1276" width="8.2" height="8.2" rx="1.2" fill="#56d364"/>
-<rect x="124" y="1276" width="8.2" height="8.2" rx="1.2" fill="#56d364"/>
-<rect x="134" y="1276" width="8.2" height="8.2" rx="1.2" fill="#56d364"/>
+<rect x="114" y="1276" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
+<rect x="124" y="1276" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
+<rect x="134" y="1276" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
 <rect x="144" y="1276" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
 <rect x="154" y="1276" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
 <rect x="164" y="1276" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
@@ -2561,9 +2561,9 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="94" y="1296" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
 <rect x="104" y="1296" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
 <rect x="114" y="1296" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
-<rect x="124" y="1296" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
-<rect x="134" y="1296" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
-<rect x="144" y="1296" width="8.2" height="8.2" rx="1.2" fill="#2ea043"/>
+<rect x="124" y="1296" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
+<rect x="134" y="1296" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
+<rect x="144" y="1296" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
 <rect x="154" y="1296" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
 <rect x="164" y="1296" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
 <rect x="174" y="1296" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
@@ -2590,9 +2590,9 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="164" y="1306" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
 <rect x="174" y="1306" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
 <rect x="184" y="1306" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
-<rect x="194" y="1306" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
-<rect x="204" y="1306" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
-<rect x="214" y="1306" width="8.2" height="8.2" rx="1.2" fill="#196c2e"/>
+<rect x="194" y="1306" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
+<rect x="204" y="1306" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
+<rect x="214" y="1306" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
 <rect x="224" y="1306" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
 <rect x="234" y="1306" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
 </g>
@@ -2606,10 +2606,10 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="104" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
 <rect x="114" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
 <rect x="124" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
-<rect x="134" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
-<rect x="144" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
-<rect x="154" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
-<rect x="164" y="1316" width="8.2" height="8.2" rx="1.2" fill="#033a16"/>
+<rect x="134" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
+<rect x="144" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
+<rect x="154" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
+<rect x="164" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
 <rect x="174" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
 <rect x="184" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
 <rect x="194" y="1316" width="8.2" height="8.2" rx="1.2" fill="#3d444d"/>
@@ -2620,10 +2620,10 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 </g>
 <rect x="262" y="1139" width="12" height="12" rx="2" fill="#56d364"/>
 <text x="285" y="1151" class="muted" text-anchor="start">TypeScript</text>
-<text x="465" y="1151" class="" text-anchor="end">77.5%</text>
+<text x="465" y="1151" class="" text-anchor="end">76.9%</text>
 <rect x="262" y="1178" width="12" height="12" rx="2" fill="#2ea043"/>
 <text x="285" y="1190" class="muted" text-anchor="start">JavaScript</text>
-<text x="465" y="1190" class="" text-anchor="end">10.3%</text>
+<text x="465" y="1190" class="" text-anchor="end">10.2%</text>
 <rect x="262" y="1217" width="12" height="12" rx="2" fill="#196c2e"/>
 <text x="285" y="1229" class="muted" text-anchor="start">CSS</text>
 <text x="465" y="1229" class="" text-anchor="end">6.7%</text>
@@ -2632,9 +2632,9 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="465" y="1268" class="" text-anchor="end">3.6%</text>
 <rect x="262" y="1295" width="12" height="12" rx="2" fill="#3d444d"/>
 <text x="285" y="1307" class="muted" text-anchor="start">Other</text>
-<text x="465" y="1307" class="" text-anchor="end">1.8%</text>
+<text x="465" y="1307" class="" text-anchor="end">2.7%</text>
 <text x="43" y="1354" class="sub" text-anchor="start">By code bytes in public, non-fork repos</text>
-<text x="513" y="1157" class="num" text-anchor="start">3,037</text>
+<text x="513" y="1157" class="num" text-anchor="start">3,045</text>
 <text x="636" y="1155" class="muted" text-anchor="start">this year, including private</text>
 <g class="on" style="--at:1.32s">
 <rect x="514" y="1181" width="17" height="17" rx="3" fill="#151b23"/>
@@ -2700,7 +2700,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="640" y="1307" width="17" height="17" rx="3" fill="#033a16"/>
 </g>
 <g class="on" style="--at:1.95s">
-<rect x="661" y="1181" width="17" height="17" rx="3" fill="#033a16"/>
+<rect x="661" y="1181" width="17" height="17" rx="3" fill="#196c2e"/>
 <rect x="661" y="1202" width="17" height="17" rx="3" fill="#196c2e"/>
 <rect x="661" y="1223" width="17" height="17" rx="3" fill="#2ea043"/>
 <rect x="661" y="1244" width="17" height="17" rx="3" fill="#196c2e"/>
@@ -2722,11 +2722,11 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="703" y="1202" width="17" height="17" rx="3" fill="#196c2e"/>
 <rect x="703" y="1223" width="17" height="17" rx="3" fill="#033a16"/>
 <rect x="703" y="1244" width="17" height="17" rx="3" fill="#56d364"/>
-<rect x="703" y="1265" width="17" height="17" rx="3" fill="#151b23"/>
+<rect x="703" y="1265" width="17" height="17" rx="3" fill="#033a16"/>
 </g>
-<text x="750" y="1205" class="hot" text-anchor="start">36 days</text>
+<text x="750" y="1205" class="hot" text-anchor="start">37 days</text>
 <text x="750" y="1228" class="muted" text-anchor="start">Current streak</text>
-<text x="750" y="1277" class="hot" text-anchor="start">41 days</text>
+<text x="750" y="1277" class="hot" text-anchor="start">42 days</text>
 <text x="750" y="1300" class="muted" text-anchor="start">Active this year</text>
 <text x="513" y="1354" class="sub" text-anchor="start">Oct 11 – Dec 17</text>
 <text x="745" y="1354" class="sub" text-anchor="start">Less</text>
