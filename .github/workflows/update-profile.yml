@@ -3,6 +3,8 @@ name: Update profile card
 on:
   schedule:
     - cron: "0 */2 * * *"
+  pull_request:
+    branches: [dev, staging]
   workflow_dispatch:
     inputs:
       force_render:
@@ -50,7 +52,7 @@ jobs:
           fi
 
       - name: Cache Playwright Chromium
-        if: steps.build.outputs.changed == 'true' || inputs.force_render == true
+        if: steps.build.outputs.changed == 'true' || inputs.force_render == true || github.event_name == 'pull_request'
         id: pw-cache
         uses: actions/cache@v4
         with:
@@ -58,7 +60,7 @@ jobs:
           key: playwright-chromium-${{ runner.os }}-v1
 
       - name: Install render and verification dependencies
-        if: steps.build.outputs.changed == 'true' || inputs.force_render == true
+        if: steps.build.outputs.changed == 'true' || inputs.force_render == true || github.event_name == 'pull_request'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-liberation
@@ -66,13 +68,14 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Render reduced-motion PNG and verify card
-        if: steps.build.outputs.changed == 'true' || inputs.force_render == true
+        if: steps.build.outputs.changed == 'true' || inputs.force_render == true || github.event_name == 'pull_request'
         run: |
           python generator/render.py
           python generator/check.py ci
 
       - name: Commit and push updated profile
         if: >
+          github.event_name != 'pull_request' &&
           steps.build.outputs.changed == 'true' &&
           (github.ref == 'refs/heads/main' || inputs.commit_changes == true)
         run: |
