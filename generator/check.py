@@ -84,8 +84,13 @@ def verify(mode: str = "local") -> None:
     soup = bs4.BeautifulSoup(html, "html.parser")
     assert [i.parent["href"] for i in soup.select("a img")] == [
         "https://www.linkedin.com/in/kelvin-bonner-595675367",
-        "https://x.com/kbkbkb233",
+        "https://x.com/kbtech887",
     ]
+    assert [i["alt"] for i in soup.select("a img")] == ["LinkedIn", "@kbtech887"]
+    x_svg = ET.parse(REPO / "x.svg").getroot()
+    assert x_svg.get("aria-label") == "@kbtech887"
+    assert [e.text for e in x_svg.iter() if e.tag.endswith(("title", "text"))] == ["@kbtech887", "@kbtech887"]
+    assert "kbkbkb233" not in md and "kbkbkb233" not in (REPO / "x.svg").read_text(encoding="utf-8")
     assert soup.select_one("details summary") is not None
     src = soup.select_one("picture source")
     assert src is not None and src["media"] == "(prefers-reduced-motion: reduce)" and src["srcset"] == "kelvin-still.png"
