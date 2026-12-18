@@ -2,7 +2,7 @@ from build import CELL, FG, G, GEN, LINE, REPO, build_card, icon
 
 LINKS = [
     ("linkedin", "LinkedIn", "https://www.linkedin.com/in/kelvin-bonner-595675367"),
-    ("x", "@kbkbkb233", "https://x.com/kbkbkb233"),
+    ("x", "@kbtech887", "https://x.com/kbtech887"),
 ]
 
 
