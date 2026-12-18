@@ -2159,7 +2159,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 </g>
 <g class="on" style="--at:1.20s">
 <path transform="translate(276 971)" fill="none" stroke="#2ea043" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8v8 M19 16v-7q0-4-4-4h-4m3-3-3 3 3 3 M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M8 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
-<text x="316" y="995" class="num" text-anchor="start">133</text>
+<text x="316" y="995" class="num" text-anchor="start">135</text>
 <text x="276" y="1027" class="muted" text-anchor="start">Pull requests</text>
 </g>
 <path stroke="#3d444d" d="M245 968v61"/>
@@ -2634,7 +2634,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="285" y="1307" class="muted" text-anchor="start">Other</text>
 <text x="465" y="1307" class="" text-anchor="end">2.7%</text>
 <text x="43" y="1354" class="sub" text-anchor="start">By code bytes in public, non-fork repos</text>
-<text x="513" y="1157" class="num" text-anchor="start">3,125</text>
+<text x="513" y="1157" class="num" text-anchor="start">3,137</text>
 <text x="636" y="1155" class="muted" text-anchor="start">this year, including private</text>
 <g class="on" style="--at:1.32s">
 <rect x="514" y="1181" width="17" height="17" rx="3" fill="#151b23"/>
