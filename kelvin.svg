@@ -2154,7 +2154,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="917" y="941" class="muted" text-anchor="end">JAN 1 – DEC 21, 2026</text>
 <g class="on" style="--at:1.10s">
 <path transform="translate(52 971)" fill="none" stroke="#2ea043" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 12h6m10 0h6 M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/>
-<text x="92" y="995" class="num" text-anchor="start">611</text>
+<text x="92" y="995" class="num" text-anchor="start">614</text>
 <text x="52" y="1027" class="muted" text-anchor="start">Commits</text>
 </g>
 <g class="on" style="--at:1.20s">
@@ -2634,7 +2634,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="285" y="1307" class="muted" text-anchor="start">Other</text>
 <text x="465" y="1307" class="" text-anchor="end">2.4%</text>
 <text x="43" y="1354" class="sub" text-anchor="start">By code bytes in public, non-fork repos</text>
-<text x="513" y="1157" class="num" text-anchor="start">3,338</text>
+<text x="513" y="1157" class="num" text-anchor="start">3,341</text>
 <text x="636" y="1155" class="muted" text-anchor="start">this year, including private</text>
 <g class="on" style="--at:1.32s">
 <rect x="514" y="1181" width="17" height="17" rx="3" fill="#033a16"/>
