@@ -13,7 +13,7 @@
 
 I use React, Next.js, Tailwind CSS and Vite for the front end, and Node.js, Express, MongoDB and PostgreSQL for the back end. I host on Vercel, take payments with Shopify and Stripe, and send email with Resend. I build offline apps with IndexedDB and Dexie, package them for iOS and Android with Capacitor and for desktop with Electron, and test with Vitest and Playwright.
 
-From January 1 through December 22, 2026, GitHub counted **3,357 contributions**, including 2,581 private contributions. My public activity included 614 commits, 158 pull requests, 0 issues and 4 new repositories. I contributed on 47 days, with a 42-day streak ending December 22.
+From January 1 through December 22, 2026, GitHub counted **3,372 contributions**, including 2,596 private contributions. My public activity included 614 commits, 158 pull requests, 0 issues and 4 new repositories. I contributed on 47 days, with a 42-day streak ending December 22.
 
 Language share by code bytes in my public, non-fork repositories was TypeScript 75.03%, JavaScript 12.59%, CSS 6.64%, HTML 3.32%, Swift 0.92%, Python 0.85%, Java 0.44% and Kotlin 0.20%. Each square represents about 0.25% of the total.
 

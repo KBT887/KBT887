@@ -2634,7 +2634,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="285" y="1307" class="muted" text-anchor="start">Other</text>
 <text x="465" y="1307" class="" text-anchor="end">2.4%</text>
 <text x="43" y="1354" class="sub" text-anchor="start">By code bytes in public, non-fork repos</text>
-<text x="513" y="1157" class="num" text-anchor="start">3,357</text>
+<text x="513" y="1157" class="num" text-anchor="start">3,372</text>
 <text x="636" y="1155" class="muted" text-anchor="start">this year, including private</text>
 <g class="on" style="--at:1.32s">
 <rect x="514" y="1181" width="17" height="17" rx="3" fill="#033a16"/>
