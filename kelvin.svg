@@ -2151,7 +2151,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 </g>
 <path stroke="#3d444d" d="M36 902H924"/>
 <rect x="43" y="929" width="11" height="11" rx="1" fill="#56d364"/><text x="66" y="941" class="hot" text-anchor="start">PUBLIC ACTIVITY</text>
-<text x="917" y="941" class="muted" text-anchor="end">JAN 1 – DEC 24, 2026</text>
+<text x="917" y="941" class="muted" text-anchor="end">JAN 1 – DEC 25, 2026</text>
 <g class="on" style="--at:1.10s">
 <path transform="translate(52 971)" fill="none" stroke="#2ea043" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 12h6m10 0h6 M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/>
 <text x="92" y="995" class="num" text-anchor="start">614</text>
@@ -2723,12 +2723,13 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="703" y="1223" width="17" height="17" rx="3" fill="#033a16"/>
 <rect x="703" y="1244" width="17" height="17" rx="3" fill="#151b23"/>
 <rect x="703" y="1265" width="17" height="17" rx="3" fill="#033a16"/>
+<rect x="703" y="1286" width="17" height="17" rx="3" fill="#151b23"/>
 </g>
 <text x="750" y="1205" class="hot" text-anchor="start">1 day</text>
 <text x="750" y="1228" class="muted" text-anchor="start">Current streak</text>
 <text x="750" y="1277" class="hot" text-anchor="start">48 days</text>
 <text x="750" y="1300" class="muted" text-anchor="start">Active this year</text>
-<text x="513" y="1354" class="sub" text-anchor="start">Oct 18 – Dec 24</text>
+<text x="513" y="1354" class="sub" text-anchor="start">Oct 18 – Dec 25</text>
 <text x="745" y="1354" class="sub" text-anchor="start">Less</text>
 <text x="917" y="1354" class="sub" text-anchor="end">More</text>
 <rect x="789" y="1343" width="12" height="12" rx="2" fill="#151b23"/>
