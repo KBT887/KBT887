@@ -2,7 +2,7 @@
   "start": "2026-01-01",
   "end": "2026-12-25",
   "cal_start": "2026-10-18",
-  "total": 3395,
+  "total": 3437,
   "active_days": 49,
   "streak": 2,
   "streak_end": "2026-12-25",
@@ -12,7 +12,7 @@
     "totalPullRequestReviewContributions": 0,
     "totalIssueContributions": 0,
     "totalRepositoryContributions": 4,
-    "restrictedContributionsCount": 2618
+    "restrictedContributionsCount": 2660
   },
   "repos": 3,
   "languages": {
@@ -455,6 +455,6 @@
     "2026-12-22": 31,
     "2026-12-23": 0,
     "2026-12-24": 1,
-    "2026-12-25": 22
+    "2026-12-25": 64
   }
 }
