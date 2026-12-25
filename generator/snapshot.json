@@ -2,17 +2,17 @@
   "start": "2026-01-01",
   "end": "2026-12-25",
   "cal_start": "2026-10-18",
-  "total": 3373,
-  "active_days": 48,
-  "streak": 1,
-  "streak_end": "2026-12-24",
+  "total": 3395,
+  "active_days": 49,
+  "streak": 2,
+  "streak_end": "2026-12-25",
   "stats": {
     "totalCommitContributions": 614,
     "totalPullRequestContributions": 159,
     "totalPullRequestReviewContributions": 0,
     "totalIssueContributions": 0,
     "totalRepositoryContributions": 4,
-    "restrictedContributionsCount": 2596
+    "restrictedContributionsCount": 2618
   },
   "repos": 3,
   "languages": {
@@ -94,7 +94,7 @@
     "2026-12-22": 1,
     "2026-12-23": 0,
     "2026-12-24": 1,
-    "2026-12-25": 0
+    "2026-12-25": 1
   },
   "days": {
     "2026-01-01": 0,
@@ -455,6 +455,6 @@
     "2026-12-22": 31,
     "2026-12-23": 0,
     "2026-12-24": 1,
-    "2026-12-25": 0
+    "2026-12-25": 22
   }
 }
