@@ -2159,7 +2159,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 </g>
 <g class="on" style="--at:1.20s">
 <path transform="translate(276 971)" fill="none" stroke="#2ea043" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8v8 M19 16v-7q0-4-4-4h-4m3-3-3 3 3 3 M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M8 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
-<text x="316" y="995" class="num" text-anchor="start">159</text>
+<text x="316" y="995" class="num" text-anchor="start">162</text>
 <text x="276" y="1027" class="muted" text-anchor="start">Pull requests</text>
 </g>
 <path stroke="#3d444d" d="M245 968v61"/>
@@ -2634,7 +2634,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="285" y="1307" class="muted" text-anchor="start">Other</text>
 <text x="465" y="1307" class="" text-anchor="end">2.4%</text>
 <text x="43" y="1354" class="sub" text-anchor="start">By code bytes in public, non-fork repos</text>
-<text x="513" y="1157" class="num" text-anchor="start">3,544</text>
+<text x="513" y="1157" class="num" text-anchor="start">3,574</text>
 <text x="636" y="1155" class="muted" text-anchor="start">this year, including private</text>
 <g class="on" style="--at:1.32s">
 <rect x="514" y="1181" width="17" height="17" rx="3" fill="#033a16"/>
@@ -2724,11 +2724,11 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="703" y="1244" width="17" height="17" rx="3" fill="#151b23"/>
 <rect x="703" y="1265" width="17" height="17" rx="3" fill="#033a16"/>
 <rect x="703" y="1286" width="17" height="17" rx="3" fill="#2ea043"/>
-<rect x="703" y="1307" width="17" height="17" rx="3" fill="#151b23"/>
+<rect x="703" y="1307" width="17" height="17" rx="3" fill="#033a16"/>
 </g>
-<text x="750" y="1205" class="hot" text-anchor="start">2 days</text>
+<text x="750" y="1205" class="hot" text-anchor="start">3 days</text>
 <text x="750" y="1228" class="muted" text-anchor="start">Current streak</text>
-<text x="750" y="1277" class="hot" text-anchor="start">49 days</text>
+<text x="750" y="1277" class="hot" text-anchor="start">50 days</text>
 <text x="750" y="1300" class="muted" text-anchor="start">Active this year</text>
 <text x="513" y="1354" class="sub" text-anchor="start">Oct 18 – Dec 26</text>
 <text x="745" y="1354" class="sub" text-anchor="start">Less</text>
