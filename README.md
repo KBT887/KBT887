@@ -13,7 +13,7 @@
 
 I use React, Next.js, Tailwind CSS and Vite for the front end, and Node.js, Express, MongoDB and PostgreSQL for the back end. I host on Vercel, take payments with Shopify and Stripe, and send email with Resend. I build offline apps with IndexedDB and Dexie, package them for iOS and Android with Capacitor and for desktop with Electron, and test with Vitest and Playwright.
 
-From January 1 through December 25, 2026, GitHub counted **3,544 contributions**, including 2,767 private contributions. My public activity included 614 commits, 159 pull requests, 0 issues and 4 new repositories. I contributed on 49 days, with a 2-day streak ending December 25.
+From January 1 through December 26, 2026, GitHub counted **3,544 contributions**, including 2,767 private contributions. My public activity included 614 commits, 159 pull requests, 0 issues and 4 new repositories. I contributed on 49 days, with a 2-day streak ending December 25.
 
 Language share by code bytes in my public, non-fork repositories was TypeScript 75.03%, JavaScript 12.59%, CSS 6.64%, HTML 3.32%, Swift 0.92%, Python 0.85%, Java 0.44% and Kotlin 0.20%. Each square represents about 0.25% of the total.
 
@@ -37,4 +37,4 @@ I also built [C' Lifts](https://github.com/KBT887/clifts), an offline workout co
 
 For a website, an online store or monthly site care, **[start at kbtech.ca](https://kbtech.ca)**.
 
-<!-- Owner: Kelvin Bonner. Last reviewed: 2026-12-25. Review when: a new site launches, a site above goes offline, the agency name or services change, the Ghost Entertainment repository stops being public, or I finish at the University of Windsor. -->
+<!-- Owner: Kelvin Bonner. Last reviewed: 2026-12-26. Review when: a new site launches, a site above goes offline, the agency name or services change, the Ghost Entertainment repository stops being public, or I finish at the University of Windsor. -->
