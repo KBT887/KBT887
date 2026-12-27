@@ -2634,7 +2634,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <text x="285" y="1307" class="muted" text-anchor="start">Other</text>
 <text x="465" y="1307" class="" text-anchor="end">2.4%</text>
 <text x="43" y="1354" class="sub" text-anchor="start">By code bytes in public, non-fork repos</text>
-<text x="513" y="1157" class="num" text-anchor="start">3,631</text>
+<text x="513" y="1157" class="num" text-anchor="start">3,712</text>
 <text x="636" y="1155" class="muted" text-anchor="start">this year, including private</text>
 <g class="on" style="--at:1.32s">
 <rect x="514" y="1181" width="17" height="17" rx="3" fill="#151b23"/>
@@ -2715,7 +2715,7 @@ text{font-family:Consolas,'Liberation Mono',monospace;fill:#f0f6fc;font-size:17p
 <rect x="682" y="1244" width="17" height="17" rx="3" fill="#151b23"/>
 <rect x="682" y="1265" width="17" height="17" rx="3" fill="#033a16"/>
 <rect x="682" y="1286" width="17" height="17" rx="3" fill="#2ea043"/>
-<rect x="682" y="1307" width="17" height="17" rx="3" fill="#196c2e"/>
+<rect x="682" y="1307" width="17" height="17" rx="3" fill="#2ea043"/>
 </g>
 <g class="on" style="--at:2.13s">
 <rect x="703" y="1181" width="17" height="17" rx="3" fill="#033a16"/>
