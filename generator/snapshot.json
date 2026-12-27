@@ -1,18 +1,18 @@
 {
   "start": "2026-01-01",
-  "end": "2026-12-26",
-  "cal_start": "2026-10-18",
-  "total": 3602,
-  "active_days": 50,
-  "streak": 3,
-  "streak_end": "2026-12-26",
+  "end": "2026-12-27",
+  "cal_start": "2026-10-25",
+  "total": 3631,
+  "active_days": 51,
+  "streak": 4,
+  "streak_end": "2026-12-27",
   "stats": {
     "totalCommitContributions": 614,
     "totalPullRequestContributions": 162,
     "totalPullRequestReviewContributions": 0,
     "totalIssueContributions": 0,
     "totalRepositoryContributions": 4,
-    "restrictedContributionsCount": 2822
+    "restrictedContributionsCount": 2851
   },
   "repos": 3,
   "languages": {
@@ -26,13 +26,6 @@
     "Kotlin": 9316
   },
   "cal_levels": {
-    "2026-10-18": 1,
-    "2026-10-19": 1,
-    "2026-10-20": 1,
-    "2026-10-21": 0,
-    "2026-10-22": 0,
-    "2026-10-23": 0,
-    "2026-10-24": 0,
     "2026-10-25": 0,
     "2026-10-26": 0,
     "2026-10-27": 0,
@@ -95,7 +88,8 @@
     "2026-12-23": 0,
     "2026-12-24": 1,
     "2026-12-25": 3,
-    "2026-12-26": 1
+    "2026-12-26": 2,
+    "2026-12-27": 1
   },
   "days": {
     "2026-01-01": 0,
@@ -457,6 +451,7 @@
     "2026-12-23": 0,
     "2026-12-24": 1,
     "2026-12-25": 173,
-    "2026-12-26": 56
+    "2026-12-26": 80,
+    "2026-12-27": 5
   }
 }
