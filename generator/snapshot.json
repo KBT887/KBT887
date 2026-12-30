@@ -2,26 +2,26 @@
   "start": "2026-01-01",
   "end": "2026-12-29",
   "cal_start": "2026-10-25",
-  "total": 3725,
+  "total": 3780,
   "active_days": 53,
   "streak": 6,
   "streak_end": "2026-12-29",
   "stats": {
-    "totalCommitContributions": 614,
-    "totalPullRequestContributions": 165,
+    "totalCommitContributions": 658,
+    "totalPullRequestContributions": 177,
     "totalPullRequestReviewContributions": 0,
     "totalIssueContributions": 0,
-    "totalRepositoryContributions": 4,
-    "restrictedContributionsCount": 2942
+    "totalRepositoryContributions": 5,
+    "restrictedContributionsCount": 2940
   },
-  "repos": 3,
+  "repos": 4,
   "languages": {
     "TypeScript": 3574857,
-    "JavaScript": 599935,
-    "CSS": 316362,
-    "HTML": 158208,
+    "JavaScript": 964066,
+    "CSS": 317912,
+    "HTML": 173747,
+    "Python": 47144,
     "Swift": 43856,
-    "Python": 40623,
     "Java": 21183,
     "Kotlin": 9316
   },
@@ -455,7 +455,7 @@
     "2026-12-25": 173,
     "2026-12-26": 152,
     "2026-12-27": 15,
-    "2026-12-28": 9,
-    "2026-12-29": 3
+    "2026-12-28": 12,
+    "2026-12-29": 55
   }
 }
